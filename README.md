@@ -1,4 +1,4 @@
 my name is nebby i am 22 years old (8/17)<br><br>
 my main interests are project moon, ryūnosuke akutagawa (the author) & bungo stray dogs<br><br>
 usually afk if you want to chat whisper me and i'll probably see it<br><br>
-i block whoever
+i block freely

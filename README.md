@@ -5,5 +5,4 @@
 <p align="center">i block freely</p> 
 <p align="center">my main interests are project moon, ryūnosuke akutagawa (the author) & bungo stray dogs</p>
 <p align="center">usually tabbed out / peoplewatching. whisper to interact</p>
-<p align="center">my other interests i can hold conversations about are</p>
 <p align="center">very normal about hell screen, ryoshu & shiomi yoru</p>

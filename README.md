@@ -6,3 +6,4 @@
 <p align="center">my main interests are project moon, ryūnosuke akutagawa (the author) & bungo stray dogs</p>
 <p align="center">usually tabbed out / peoplewatching. whisper to interact</p>
 <p align="center">very normal about hell screen, ryoshu & shiomi yoru</p>
+<p align="center">if you're a project moon pony and have an atabook chances are i have 'birded' you 🐦🦃🐔🐓🐣🐤🐥🐧🕊️🦅🦆🦢🦉🦤🦩🦚🦜🐦‍⬛🪿</p>
